@@ -1,0 +1,6 @@
+id,category,question,expected_contains
+1,sql,How many rows are in the sales table?,count
+2,sql,What is total revenue?,sum
+3,rag,What is the refund policy?,refund
+4,rag,How do I contact support?,support
+5,agent,Show top 3 products by revenue,top
